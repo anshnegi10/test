@@ -1,0 +1,94 @@
+﻿  Γû▓ Next.js 14.2.5
+  - Environments: .env.local
+
+   Creating an optimized production build ...
+ Γ£ô Compiled successfully
+   Linting and checking validity of types ...
+   Collecting page data ...
+node.exe : Error: Please define the 
+MONGODB_URI environment variable inside 
+.env.local
+At C:\Program Files\nodejs\npx.ps1:29 
+char:3
++   & $NODE_EXE $NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecifi 
+   ed: (Error: Please d...side .env.loc  
+  al:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeComm 
+   andError
+ 
+    at 14184 (C:\Users\anshn\SEM 6\estate
+hub-clean\.next\server\app\api\auth\regis
+ter\route.js:1:1829)
+    at t (C:\Users\anshn\SEM 6\estatehub-
+clean\.next\server\webpack-runtime.js:1:1
+28)
+    at 49415 (C:\Users\anshn\SEM 6\estate
+hub-clean\.next\server\app\api\auth\regis
+ter\route.js:1:593)
+    at t (C:\Users\anshn\SEM 6\estatehub-
+clean\.next\server\webpack-runtime.js:1:1
+28)
+    at t (C:\Users\anshn\SEM 6\estatehub-
+clean\.next\server\app\api\auth\register\
+route.js:1:2492)
+    at C:\Users\anshn\SEM 6\estatehub-cle
+an\.next\server\app\api\auth\register\rou
+te.js:1:2527
+    at t.X (C:\Users\anshn\SEM 6\estatehu
+b-clean\.next\server\webpack-runtime.js:1
+:1206)
+    at C:\Users\anshn\SEM 6\estatehub-cle
+an\.next\server\app\api\auth\register\rou
+te.js:1:2505
+    at Object.<anonymous> 
+(C:\Users\anshn\SEM 6\estatehub-clean\.ne
+xt\server\app\api\auth\register\route.js:
+1:2555)
+    at Module._compile (node:internal/mod
+ules/cjs/loader:1730:14)
+Error: Please define the MONGODB_URI 
+environment variable inside .env.local
+    at 14184 (C:\Users\anshn\SEM 6\estate
+hub-clean\.next\server\app\api\properties
+\route.js:1:1420)
+    at t (C:\Users\anshn\SEM 6\estatehub-
+clean\.next\server\webpack-runtime.js:1:1
+28)
+    at 5735 (C:\Users\anshn\SEM 6\estateh
+ub-clean\.next\server\app\api\properties\
+route.js:1:546)
+    at t (C:\Users\anshn\SEM 6\estatehub-
+clean\.next\server\webpack-runtime.js:1:1
+28)
+    at r (C:\Users\anshn\SEM 6\estatehub-
+clean\.next\server\app\api\properties\rou
+te.js:1:2501)
+    at C:\Users\anshn\SEM 6\estatehub-cle
+an\.next\server\app\api\properties\route.
+js:1:2532
+    at t.X (C:\Users\anshn\SEM 6\estatehu
+b-clean\.next\server\webpack-runtime.js:1
+:1206)
+    at C:\Users\anshn\SEM 6\estatehub-cle
+an\.next\server\app\api\properties\route.
+js:1:2514
+    at Object.<anonymous> 
+(C:\Users\anshn\SEM 6\estatehub-clean\.ne
+xt\server\app\api\properties\route.js:1:2
+559)
+    at Module._compile (node:internal/mod
+ules/cjs/loader:1730:14)
+
+> Build error occurred
+Error: Failed to collect page data for 
+/api/auth/register
+    at C:\Users\anshn\SEM 6\estatehub-cle
+an\node_modules\next\dist\build\utils.js:
+1268:15
+    at process.processTicksAndRejections 
+(node:internal/process/task_queues:105:5)
+ {
+  type: 'Error'
+}
